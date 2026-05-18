@@ -67,6 +67,23 @@ export const wordBanks = {
       "lesion", "mucosa", "necrosis", "nervous", "optical", "palliative", "perinatal"
     ],
   },
+  space: {
+    name: "Space",
+    words: [
+      "nebula", "quasar", "exoplanet", "stellar", "orbit", "parallax", "accretion",
+      "photon", "singularity", "ecliptic", "pulsar", "magnetar", "corona", "solstice",
+      "aphelion", "perihelion", "zenith", "nadir", "azimuth", "celestial", "cosmic",
+      "interstellar", "intergalactic", "gravitational", "relativistic", "luminous",
+      "spectral", "radiant", "elliptical", "hyperbolic", "parabolic", "galactic",
+      "heliocentric", "geocentric", "equinox", "syzygy", "apogee", "perigee",
+      "chromosphere", "photosphere", "magnetosphere", "stratosphere", "ionosphere",
+      "baryonic", "neutrino", "antimatter", "dark", "vacuum", "void", "infinite",
+      "trajectory", "perturbation", "precession", "obliquity", "inclination",
+      "declination", "ascension", "conjunction", "opposition", "occultation",
+      "diffraction", "refraction", "redshift", "blueshift", "supernova", "remnant",
+      "protostar", "dwarf", "giant", "binary", "cluster", "filament", "horizon",
+    ],
+  },
   literature: {
     name: "Literature",
     words: [
