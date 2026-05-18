@@ -1,0 +1,328 @@
+/* ── Light theme variables ── */
+.app {
+  --bg: #f8f7f4;
+  --surface: #ffffff;
+  --border: #e2e0d8;
+  --text: #2c2a26;
+  --text-muted: #6b6760;
+  --accent: #5b4fcf;
+  --accent-hover: #4940b5;
+  --accent-text: #ffffff;
+  --pill-bg: #eeecf0;
+  --pill-active: #5b4fcf;
+  --pill-active-text: #ffffff;
+  --output-bg: #fefefe;
+  --copy-bg: #eef2ff;
+  --copy-text: #5b4fcf;
+  --copy-active: #22c55e;
+  --footer-text: #9d9a94;
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  transition: background 0.2s, color 0.2s;
+}
+
+/* ── Dark theme variables ── */
+.app.dark {
+  --bg: #141318;
+  --surface: #1e1c24;
+  --border: #2e2c38;
+  --text: #e8e6f0;
+  --text-muted: #8b88a0;
+  --accent: #7c6fe8;
+  --accent-hover: #9284f0;
+  --accent-text: #ffffff;
+  --pill-bg: #28262e;
+  --pill-active: #7c6fe8;
+  --pill-active-text: #ffffff;
+  --output-bg: #1a1820;
+  --copy-bg: #272340;
+  --copy-text: #a89ef5;
+  --copy-active: #34d399;
+  --footer-text: #4e4c5e;
+}
+
+/* ── Header ── */
+.header {
+  padding: 2rem 2rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.subtitle {
+  max-width: 800px;
+  margin: 0.4rem auto 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.dark-toggle {
+  background: var(--pill-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.4rem 0.6rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  line-height: 1;
+  transition: background 0.15s;
+}
+
+.dark-toggle:hover {
+  background: var(--border);
+}
+
+/* ── Main layout ── */
+.main {
+  flex: 1;
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* ── Controls ── */
+.controls {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.control-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.pill {
+  background: var(--pill-bg);
+  color: var(--text);
+  border: 1px solid transparent;
+  border-radius: 9999px;
+  padding: 0.45rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, box-shadow 0.15s;
+}
+
+.pill:hover {
+  background: var(--border);
+}
+
+.pill.active {
+  background: var(--pill-active);
+  color: var(--pill-active-text);
+  border-color: transparent;
+}
+
+/* ── Count slider ── */
+.count-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.slider {
+  flex: 1;
+  accent-color: var(--accent);
+  height: 4px;
+  cursor: pointer;
+}
+
+.count-number {
+  width: 70px;
+  padding: 0.4rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.count-number:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+/* ── Checkbox ── */
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: var(--text);
+}
+
+.checkbox-label input[type="checkbox"] {
+  width: 1rem;
+  height: 1rem;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+/* ── Generate button ── */
+.generate-btn {
+  background: var(--accent);
+  color: var(--accent-text);
+  border: none;
+  border-radius: 10px;
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: background 0.15s, transform 0.1s;
+}
+
+.generate-btn:hover {
+  background: var(--accent-hover);
+}
+
+.generate-btn:active {
+  transform: scale(0.98);
+}
+
+/* ── Output ── */
+.output-section {
+  background: var(--output-bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.output-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.output-meta {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+}
+
+.copy-btn {
+  background: var(--copy-bg);
+  color: var(--copy-text);
+  border: none;
+  border-radius: 8px;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.copy-btn:hover {
+  filter: brightness(0.95);
+}
+
+.copy-btn.copied {
+  background: transparent;
+  color: var(--copy-active);
+}
+
+.output-text {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.output-text p {
+  margin: 0;
+  line-height: 1.75;
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+/* ── Footer ── */
+.footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: var(--footer-text);
+  font-size: 0.85rem;
+  border-top: 1px solid var(--border);
+}
+
+.footer a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .header {
+    padding: 1.25rem 1.25rem 1rem;
+  }
+
+  .main {
+    padding: 1.25rem;
+    gap: 1.25rem;
+  }
+
+  .controls {
+    padding: 1.25rem;
+  }
+
+  .title {
+    font-size: 1.35rem;
+  }
+
+  .generate-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
