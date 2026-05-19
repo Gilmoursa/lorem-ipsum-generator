@@ -6,6 +6,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ---
 
+## [Unreleased]
+
+### Added
+
+- **Space theme** — new word bank of 70 astronomy and cosmology terms (nebula, quasar, singularity, redshift, supernova, etc.) for space and science-fiction design mockups. Closes [#1](https://github.com/Gilmoursa/lorem-ipsum-generator/issues/1).
+
+---
+
 ## [1.0.0] — 2026-05-18
 
 ### Added
